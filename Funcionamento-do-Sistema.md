@@ -18,3 +18,11 @@ dado autor pode estar relacionado a vários artigos. Cada artigo possui zero ou 
 
 Os artigos publicados possuem o **conteúdo do artigo** que aparece na web(HTML), o **arquivo RDF** de anotações
 semânticas do mesmo e uma **data de publicação**.
+
+***
+### A anotação
+A anotação semântica feita no sistema é uma anotação semi-automática. O algoritmo de anotação recebe o texto e usando a ontologia produz uma lista de anotações sugeridas.
+
+> O algoritmo divide o texto do artigo em uma lista de listas em que cada item da lista é um período do texto dividido em palavras na ordem em que as mesmas estão no período. Em seguida é construída uma lista com todos os conceitos a serem procurados no texto.
+
+* Mais informações podem ser encontradas no TCC desse projeto.
